@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/style.css">
+    <title>Buscar CEP</title>
+</head>
+<body>
+
+    <div class="container">
+        <form id="BuscarEndereco">
+            <h1>Buscar Endereço por CEP</h1>
+
+            <input type="text" id="cep" name="cep" placeholder="Digite o CEP" required>
+
+            <button type="submit" class="btnSubmit" id="btnBuscarEndereco">Buscar</button>
+
+            <button type="button" id="btnMostrarCEP" class="btntela">Buscar por Endereço</button>
+        </form>
+        
+        <form id="BuscarCEP" class="escondido">
+            <h1>Buscar CEP</h1>
+
+            <input type="text" id="endereco" name="endereco" placeholder="Digite o Endereço" required>
+
+            <input type="text" id="cidade" name="cidade" placeholder="Digite o Cidade" required>
+
+            <input type="text" id="estado" name="estado" placeholder="Digite o Estado" required>
+
+            <button type="submit" class="btnSubmit" id="btnBuscarCEP">Buscar</button>
+
+            <button type="button" id="btnMostrarEndereco" class="btntela">Buscar por CEP</button>
+        </form>
+
+        <div id="resultado">
+
+        </div>
+
+    </div>
+    <script src="assets/script.js"></script>
+</body>
+</html>
